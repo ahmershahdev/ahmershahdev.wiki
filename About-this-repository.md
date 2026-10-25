@@ -1,4 +1,3 @@
-# About this repository
 
 `ahmershahdev/ahmershahdev` is a GitHub profile repository: its `README.md` is shown on
 [github.com/ahmershahdev](https://github.com/ahmershahdev), and GitHub Pages serves it at

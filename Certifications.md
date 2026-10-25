@@ -1,4 +1,3 @@
-# Certifications
 
 13 credentials, each linked to the issuer's own verification page. Same list as [ahmershah.dev](https://ahmershah.dev/#certificates).
 

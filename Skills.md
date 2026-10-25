@@ -1,4 +1,3 @@
-# Skills
 
 Same five-dot scale as [ahmershah.dev](https://ahmershah.dev/#skills).
 

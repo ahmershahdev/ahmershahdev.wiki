@@ -1,4 +1,3 @@
-# Projects
 
 In portfolio order. Each has a case study on ahmershah.dev and its source on GitHub.
 

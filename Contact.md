@@ -1,4 +1,3 @@
-# Contact
 
 - Email: support@ahmershah.dev
 - Book a call: [calendly.com/syedahmershah](https://calendly.com/syedahmershah) (Zoom or Google Meet)

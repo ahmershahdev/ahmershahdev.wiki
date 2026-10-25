@@ -1,4 +1,3 @@
-# Education and Experience
 
 ## Experience
 
