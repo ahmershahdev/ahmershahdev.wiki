@@ -9,3 +9,4 @@ Same five-dot scale as [ahmershah.dev](https://ahmershah.dev/#skills).
 | Fundamentals | Data structures and algorithms `●●●●○` · OOP `●●●○○` |
 | Platforms and tools | Git `●●●●●` · GitHub `●●●●●` · SEO `●●●●●` · Shopify `●●●○○` |
 | AI toolkit | ChatGPT · Claude · Claude Code · Codex · Gemini · DeepSeek |
+| Also in the eight projects | TypeScript · Flask · Django REST Framework · Next.js · Inertia · Redis · Celery · Docker · Vite · Three.js · Playwright · Stripe · GitHub Actions |
