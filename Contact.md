@@ -9,7 +9,7 @@ The complete, current list is on [ahmershah.dev](https://ahmershah.dev) and in t
 [README](https://github.com/ahmershahdev/ahmershahdev#06--find-me-online). Anything not listed
 there is not Syed Ahmer Shah.
 
-- Career: [LinkedIn](https://linkedin.com/in/syedahmershah) · [Wellfound](https://wellfound.com/u/syedahmershah) · [Arc.dev](https://arc.dev/@syedahmershah)
+- Career: [LinkedIn](https://linkedin.com/in/syedahmershah) · [Wellfound](https://wellfound.com/u/syedahmershah) · [Arc.dev](https://arc.dev/@syedahmershah) · [The Org](https://theorg.com/org/syed-ahmer-shah)
 - Code: [GitHub](https://github.com/ahmershahdev) · [GitLab](https://gitlab.com/ahmershahdev) · [LeetCode](https://leetcode.com/u/syedahmershah) · [HackerRank](https://www.hackerrank.com/profile/syedahmershah) · [Credly](https://www.credly.com/users/syedahmershah/)
 - Hire: [Fiverr](https://www.fiverr.com/ahmershahdev) · [Upwork](https://www.upwork.com/freelancers/~01d033487ce8ecd83f) · [Contra](https://contra.com/syedahmershah)
 - Writing: [Blog](https://ahmershah.dev/blogs) · [DEV](https://dev.to/syedahmershah) · [Medium](https://medium.com/@syedahmershah) · [Hashnode](https://hashnode.com/@syedahmershah)
