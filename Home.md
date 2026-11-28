@@ -11,7 +11,7 @@ every fact comes from [ahmershah.dev](https://ahmershah.dev).
 
 - [[Projects]]: the eight platforms, with case studies and source
 - [[Skills]]: stack and the certificates behind each skill
-- [[Certifications]]: 38 verified certificates
+- [[Certifications]]: 29 verified certificates
 - [[Education and Experience]]
 - [[Contact]]: email, booking and official profiles
 - [[About this repository]]: how the profile is maintained
@@ -21,7 +21,7 @@ every fact comes from [ahmershah.dev](https://ahmershah.dev).
 | | |
 |:---|:---|
 | Platforms built solo | 8 (2026) |
-| Verified certificates | 38 |
+| Verified certificates | 29 |
 | LeetCode | 676 solved |
 | Articles | 63 on [ahmershah.dev/blogs](https://ahmershah.dev/blogs) |
 | Resume | [PDF](https://ahmershah.dev/docs/syed-ahmer-shah-resume.pdf) |

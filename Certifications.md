@@ -1,5 +1,5 @@
 
-38 credentials, each linked to the issuer's own verification page. Same list as [ahmershah.dev](https://ahmershah.dev/#certificates).
+29 credentials, each linked to the issuer's own verification page. Same list as [ahmershah.dev](https://ahmershah.dev/#certificates).
 
 | Certificate | Issuer | Issued | Verify |
 |:---|:---|:---|:---|
@@ -30,15 +30,6 @@
 | Java (Basic) | HackerRank | Mar 2026 | [Verify ↗](https://www.hackerrank.com/certificates/7C9EDD15AA3F) |
 | Python (Basic) | HackerRank | Mar 2026 | [Verify ↗](https://www.hackerrank.com/certificates/41AD226FDFE4) |
 | CSS (Basic) | HackerRank | Mar 2026 | [Verify ↗](https://www.hackerrank.com/certificates/4236A29E0662) |
-| C# (Basic) | HackerRank | Mar 2026 | [Verify ↗](https://www.hackerrank.com/certificates/93E77A2490A1) |
 | AI Fundamentals | DataCamp | Apr 2026 | [Verify ↗](https://www.datacamp.com/skill-verification/AIF0020635611348) |
 | Data Literacy | DataCamp | Mar 2026 | [Verify ↗](https://www.datacamp.com/skill-verification/DL0035010283908) |
-| Full Stack Software Developer (V5) | IBM · Credly | Apr 2026 | [Verify ↗](https://www.credly.com/badges/071cc72d-930e-4fb6-9060-dce19b52c685) |
-| Front-End Developer | IBM · Credly | Apr 2026 | [Verify ↗](https://www.credly.com/badges/a0dc3eb5-7a4a-4b33-b76d-1d4ef3e6724f) |
-| Back-End Development | IBM · Credly | Apr 2026 | [Verify ↗](https://www.credly.com/badges/77bf5ae5-0c8d-43dc-9dc4-3e6fa6574116) |
-| JavaScript Back-End Developer (V2) | IBM · Credly | Apr 2026 | [Verify ↗](https://www.credly.com/badges/fab5e639-811e-44b1-b7f7-0f882e6dc520) |
-| Front-End Developer | Meta · Credly | Apr 2026 | [Verify ↗](https://www.credly.com/badges/37e0ddf1-4ed2-4fa0-8ea3-1d9e6203ed4f) |
-| Git and GitHub Essentials | IBM · Credly | Apr 2026 | [Verify ↗](https://www.credly.com/badges/91dc16cd-9525-4cdf-b764-4718b1761147) |
-| Developing Websites and Front-Ends with Bootstrap | IBM · Credly | Apr 2026 | [Verify ↗](https://www.credly.com/badges/0e9ae6f9-844e-4853-95a1-0e08b2514e53) |
-| JavaScript Essentials 2 | Cisco · Credly | Mar 2025 | [Verify ↗](https://www.credly.com/badges/b16cd83e-b641-4b51-9476-07854ad57888) |
 
