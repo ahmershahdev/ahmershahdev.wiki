@@ -9,4 +9,4 @@ Same five-dot scale as [ahmershah.dev](https://ahmershah.dev/#skills).
 | Fundamentals | Data structures & algorithms `5 verified` · OOP `3 verified` |
 | Platforms and tools | Git `4 verified` · GitHub `3 verified` · Shopify · SEO `2 verified` |
 | AI toolkit | ChatGPT `1 verified` · Codex · Claude · Claude Code `2 shipped` · Gemini `1 verified` · DeepSeek |
-| Also in the nine projects | TypeScript · Flask · Django REST Framework · Django Channels · Next.js · Inertia · Redis · Celery · Docker · Vite · Three.js · Playwright · Stripe · GitHub Actions |
+| Also in the eleven projects | C++ · Qt · KDE Frameworks · HTMX · PostgreSQL · TypeScript · Flask · Django REST Framework · Django Channels · Next.js · Inertia · Redis · Celery · Docker · Vite · Three.js · Playwright · Stripe · GitHub Actions |
