@@ -8,7 +8,7 @@ Same five-dot scale as [ahmershah.dev](https://ahmershah.dev/#skills).
 | Backend and data | Node.js `3 verified` · Express `2 verified` · MongoDB · MySQL `7 verified` · SQL Server `1 verified` · Django `3 shipped` |
 | Fundamentals | Data structures & algorithms `5 verified` · OOP `3 verified` |
 | Platforms and tools | Git `4 verified` · GitHub `3 verified` · Shopify · SEO `2 verified` |
-| AI toolkit | ChatGPT `1 verified` · Codex `3 shipped` · Claude · Claude Code `2 shipped` · Gemini `1 verified` · DeepSeek |
-| Also in the fourteen projects | Go · Kubebuilder · Kubernetes · Helm · Rust · C++ · Qt · KDE Frameworks · HTMX · PostgreSQL · TypeScript · Flask · Django REST Framework · Django Channels · Next.js · Inertia · Redis · Celery · Docker · Vite · Three.js · Playwright · Stripe · GitHub Actions |
+| AI toolkit | ChatGPT `1 verified` · Codex `4 shipped` · Claude · Claude Code `2 shipped` · Gemini `1 verified` · DeepSeek |
+| Also in the fifteen projects | Go · Kubebuilder · Kubernetes · Helm · Rust · C++ · Qt · KDE Frameworks · HTMX · PostgreSQL · TypeScript · Flask · Django REST Framework · Django Channels · Next.js · Inertia · Redis · Celery · Docker · Vite · Three.js · Playwright · Stripe · GitHub Actions |
 
-Codex project evidence includes [Holiday Atlas](https://ahmershah.dev/projects/holiday-atlas), CalendarGate and SighashLab.
+Codex project evidence includes the [Headlamp OpenTelemetry Plugin](https://ahmershah.dev/projects/headlamp-otel-plugin), [Holiday Atlas](https://ahmershah.dev/projects/holiday-atlas), CalendarGate and SighashLab.
