@@ -2,14 +2,14 @@
 
 Software engineer and full-stack developer in Hyderabad, Pakistan (UTC+5, open to remote). Software
 engineering undergraduate (BSE at HITMS and ADSE at Aptech Pakistan, both to 2028). In 2026 he built
-eighteen portfolio projects and completed a full-stack internship at XCL Technologies.
+nineteen portfolio projects and completed a full-stack internship at XCL Technologies.
 
 This wiki is a short reference. The full profile is the [README](https://github.com/ahmershahdev/ahmershahdev#readme);
 every fact comes from [ahmershah.dev](https://ahmershah.dev).
 
 ## Pages
 
-- [[Projects]]: the eighteen projects, with case studies and source
+- [[Projects]]: the nineteen projects, with case studies and source
 - [[Skills]]: stack and the certificates behind each skill
 - [[Certifications]]: 29 verified certificates
 - [[Education and Experience]]
