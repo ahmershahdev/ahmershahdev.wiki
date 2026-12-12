@@ -1,5 +1,7 @@
 
-- Email: support@ahmershah.dev
+- General inquiries: hey@ahmershah.dev
+- New projects and quotes: sales@ahmershah.dev
+- Support: support@ahmershah.dev
 - Book a call: [calendly.com/syedahmershah](https://calendly.com/syedahmershah) (Zoom or Google Meet)
 - Contact form: [ahmershah.dev/#contact](https://ahmershah.dev/#contact)
 

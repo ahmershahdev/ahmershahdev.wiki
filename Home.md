@@ -13,6 +13,7 @@ every fact comes from [ahmershah.dev](https://ahmershah.dev).
 - [[Skills]]: stack and the certificates behind each skill
 - [[Certifications]]: 29 verified certificates
 - [[Education and Experience]]
+- [[Research]]: studies and open datasets
 - [[Contact]]: email, booking and official profiles
 - [[About this repository]]: how the profile is maintained
 
