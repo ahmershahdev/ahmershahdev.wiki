@@ -2,14 +2,14 @@
 
 Software engineer and full-stack developer in Hyderabad, Pakistan (UTC+5, open to remote). Software
 engineering undergraduate (BSE at HITMS and ADSE at Aptech Pakistan, both to 2028). In 2026 he built
-twenty-one portfolio projects and completed a full-stack internship at XCL Technologies.
+twenty-two portfolio projects and completed a full-stack internship at XCL Technologies.
 
 This wiki is a short reference. The full profile is the [README](https://github.com/ahmershahdev/ahmershahdev#readme);
 every fact comes from [ahmershah.dev](https://ahmershah.dev).
 
 ## Pages
 
-- [[Projects]]: the twenty-one projects, with case studies and source
+- [[Projects]]: the twenty-two projects, with case studies and source
 - [[Skills]]: stack and the certificates behind each skill
 - [[Certifications]]: 29 verified certificates
 - [[Education and Experience]]
@@ -21,8 +21,8 @@ every fact comes from [ahmershah.dev](https://ahmershah.dev).
 
 | | |
 |:---|:---|
-| Projects built solo | 21 (2026) |
+| Projects built solo | 22 (2026) |
 | Verified certificates | 29 |
 | LeetCode | 676 solved |
-| Articles | 89 on [ahmershah.dev/blogs](https://ahmershah.dev/blogs) |
+| Articles | 91 on [ahmershah.dev/blogs](https://ahmershah.dev/blogs) |
 | Resume | [PDF](https://ahmershah.dev/docs/syed-ahmer-shah-resume.pdf) |
