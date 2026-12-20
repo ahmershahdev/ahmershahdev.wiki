@@ -12,4 +12,4 @@ An audit of 94 releases of the Python `holidays` library against Pakistan's offi
 Disclosure: Syed Ahmer Shah contributes to the `holidays` library (pull requests #3903, #3913, #3929, behind the v0.107 fixes).
 He also built the reference table. The 89 primary releases predate those contributions; the follow-up results were checked against some of the same notices that informed the fixes.
 
-ORCID: [0009-0003-8008-8400](https://orcid.org/0009-0003-8008-8400)
+Research profiles: [![ORCID](assets/badges/orcid.svg)](https://orcid.org/0009-0003-8008-8400) [![Google Scholar](assets/badges/google-scholar.svg)](https://scholar.google.com/citations?user=3bSnhBsAAAAJ) [![OpenReview](assets/badges/openreview.svg)](https://openreview.net/profile?id=~Syed_Ahmer_Shah1) [![Zenodo](assets/badges/zenodo.svg)](https://zenodo.org/search?q=metadata.creators.person_or_org.identifiers.identifier%3A%220009-0003-8008-8400%22)
