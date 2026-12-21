@@ -24,5 +24,5 @@ every fact comes from [ahmershah.dev](https://ahmershah.dev).
 | Projects built solo | 26 (2026) |
 | Verified certificates | 29 |
 | LeetCode | 676 solved |
-| Articles | 97 on [ahmershah.dev/blogs](https://ahmershah.dev/blogs) |
+| Articles written | 99, with publication on [ahmershah.dev/blogs](https://ahmershah.dev/blogs) |
 | Resume | [PDF](https://ahmershah.dev/docs/syed-ahmer-shah-resume.pdf) |
