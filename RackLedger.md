@@ -14,7 +14,10 @@ Auditable server deployment history with a microversioned API, retry-safe events
 
 Five disposable operator containers ran 500 deployment workloads with 5,730 expected HTTP statuses. The measured Python application coverage reached 340/340 branches. The public demo uses seeded data; the performance measurements describe the local audit environment.
 
-- [Source and architecture](https://github.com/ahmershahdev/rackledger)
+- [Canonical source and architecture (archived)](https://github.com/ahmershahdev/rackledger)
+- [GitLab source mirror (archived)](https://gitlab.com/ahmershahdev/rackledger)
+- [Codeberg source mirror (archived)](https://codeberg.org/ahmershahdev/rackledger)
+- [Bitbucket source mirror](https://bitbucket.org/ahmershahdev/rackledger)
 - [Signed v1.0.2 container release](https://github.com/ahmershahdev/rackledger/releases/tag/v1.0.2)
-- [Artifact Hub container package](https://artifacthub.io/packages/container/rackledger/rackledger)
+- [Artifact Hub container package (Signed, Verified Publisher)](https://artifacthub.io/packages/container/rackledger/rackledger)
 - [Release audit](https://github.com/ahmershahdev/rackledger/blob/main/docs/release-audit.md)
